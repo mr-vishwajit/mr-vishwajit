@@ -26,5 +26,76 @@ Detail-oriented analyst working across **Excel / Google Sheets**, **Power BI**, 
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
+
+## Coursera Certificates (NavGurukul Foundation)
+
+<details>
+<summary><b>View All 13 Verified Certificates (Click to expand)</b></summary>
+
+<br>
+
+| Certificate | Issuer | Date | Credential |
+| :--- | :--- | :--- | :--- |
+| Build Your Career in Dubai's Hospitality Sector | Dubai College of Tourism | Dec 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/4K3P89QN5XP4) |
+| Introduction to Digital Marketing | IBM | Dec 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/06NLUDW5QE8T) |
+| Manage Leads with HubSpot | Coursera | Dec 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/SH5MYNM0MSWU) |
+| Reports, Dashboards, and Customer Success in Salesforce | Salesforce • Pathstream | Dec 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/DXW7BL9KV1EP) |
+| Opportunity Management in Salesforce | Salesforce • Pathstream | Dec 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/I33REV8XB5RL) |
+| Lead Management in Salesforce | Salesforce • Pathstream | Nov 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/ZRUW4S7SUH7L) |
+| Sales and CRM Overview | Salesforce • Pathstream | Oct 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/9SCTFGUDJO00) |
+| Google Docs | Google Cloud | Jun 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/P1OYHLE6V6AL) |
+| 2026 Most Beginner SEO Course For Complete Beginners | Alex Genadinik | Jun 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/S9B9LW7N38C3) |
+| Google Drive | Google Cloud | Jun 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/W2129YTPTK0Y) |
+| Google Calendar | Google Cloud | Jun 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/WDJ9A116PPPG) |
+| Google Sheets | Google Cloud | Jun 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/860XQ008V5MT) |
+| Gmail | Google Cloud | Jun 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/R6OGCT0W2EWH) |
+
+</details>
+
+## Pursuing Courses
+
+<details>
+<summary><b>Cybersecurity & Ethical Hacking</b></summary>
+
+- Vector Database Foundations and Core Concepts
+- Cyber Security: Identity Access Management and Authentication
+- Introduction to Ethical Hacking Principles
+- Ethical Hacking with Kali Linux
+- Exploitation and Penetration Testing with Metasploit
+- Network Traffic Analysis with Wireshark
+- Incident Response and Defense with OpenVAS
+- Ethical Hacking Capstone Project: Breach, Response, AI
+- Introduction to Computer Security
+- Introduction to Network Security
+- Security Management and Governance
+- Cybercrime
+
+</details>
+
+<details>
+<summary><b>Hospitality & Guest Operations</b></summary>
+
+- Service Foundations for Dubai's Hospitality Sector
+- Cross-Cultural Communication in the Hospitality Sector
+- Hotel Front Office Operations
+- Building High-Performance Teams in Hospitality
+- Introduction to Hospitality Revenue Management
+- Service-Led Selling in Dubai
+- Advanced Guest Experience and Service Leadership in Dubai
+
+</details>
+
+<details>
+<summary><b>Marketing, Career & Core Computing</b></summary>
+
+- Digital Advertising
+- Soft Skills for Career Success
+- Computer Hardware and Software
+
+</details>
+
+
+
+
 ### Live Birthday Countdown
 [![Live Birthday Countdown](https://img.shields.io/badge/Countdown-22%20May%201%3A08%20AM%20IST-58A6FF?style=for-the-badge)](https://mr-vishwajit.github.io/mr-vishwajit/)
